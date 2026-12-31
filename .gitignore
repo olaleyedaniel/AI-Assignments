@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Downloaded datasets
+**/data/raw/
+
+# Generated datasets
+**/data/spamassassin_emails.csv
+
+# Saved machine learning models
+**/models/*.joblib
+
+# Environment variables
+.env
